@@ -1,0 +1,56 @@
+[
+  {
+    "name": "TO-Deck16][",
+    "url": "https://example.com/maps/deck16",
+    "preview": "https://example.com/previews/deck16_small.jpg",
+    "previewBig": "https://example.com/previews/deck16_big.jpg"
+  },
+  {
+    "name": "AoT Italy",
+    "url": "https://example.com/maps/aot_italy",
+    "preview": "https://example.com/previews/aot_italy_small.jpg",
+    "previewBig": "https://example.com/previews/aot_italy_big.jpg"
+  },
+  {
+    "name": "CoLD {X@C}",
+    "url": "https://example.com/maps/cold_xac",
+    "preview": "https://example.com/previews/cold_xac_small.jpg",
+    "previewBig": "https://example.com/previews/cold_xac_big.jpg"
+  },
+  {
+    "name": "TO-IcyFort",
+    "url": "https://example.com/maps/icyfort",
+    "preview": "https://example.com/previews/icyfort_small.jpg",
+    "previewBig": "https://example.com/previews/icyfort_big.jpg"
+  },
+  {
+    "name": "Deadly Drought",
+    "url": "https://example.com/maps/deadly_drought",
+    "preview": "https://example.com/previews/deadly_drought_small.jpg",
+    "previewBig": "https://example.com/previews/deadly_drought_big.jpg"
+  },
+  {
+    "name": "WinterRansom",
+    "url": "https://example.com/maps/winter_ransom",
+    "preview": "https://example.com/previews/winter_ransom_small.jpg",
+    "previewBig": "https://example.com/previews/winter_ransom_big.jpg"
+  },
+  {
+    "name": "CIA",
+    "url": "https://example.com/maps/cia",
+    "preview": "https://example.com/previews/cia_small.jpg",
+    "previewBig": "https://example.com/previews/cia_big.jpg"
+  },
+  {
+    "name": "TO-Conundrum",
+    "url": "https://example.com/maps/conundrum",
+    "preview": "https://example.com/previews/conundrum_small.jpg",
+    "previewBig": "https://example.com/previews/conundrum_big.jpg"
+  },
+  {
+    "name": "TO-Blaze-Of-Glory",
+    "url": "https://example.com/maps/blaze_of_glory",
+    "preview": "https://example.com/previews/blaze_of_glory_small.jpg",
+    "previewBig": "https://example.com/previews/blaze_of_glory_big.jpg"
+  }
+]

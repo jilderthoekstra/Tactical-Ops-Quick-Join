@@ -3,3 +3,6 @@
 *.db
 Tactical Ops Quick Join/bin/
 Tactical Ops Quick Join/obj/
+# Exclude modern build outputs
+[Bb]in/
+[Oo]bj/
